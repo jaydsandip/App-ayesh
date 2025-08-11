@@ -1,0 +1,13 @@
+{
+  "name": "sandip-app",
+  "version": "1.0.0",
+  "description": "ayesh first app",
+  "main": "index.js",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^37.2.6"
+  },
+  "scripts": {
+    "start": "electron ."
+  }
+}
